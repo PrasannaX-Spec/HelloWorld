@@ -1,2 +1,2 @@
 name =  input("Enter your name: ")
-print(f"Hello {name}, Welcome to your first Devops Git program")
+print(f"Hello {name}, Welcome to your first Devops Git program using Python")
